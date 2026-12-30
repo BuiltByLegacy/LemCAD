@@ -1,7 +1,12 @@
 # LemCAD Release Roadmap
-**Updated:** November 4, 2026 · **Status:** proposed roadmap, subject to engineering validation and approval.
+**Updated:** December 30, 2026 · **Status:** discontinued. No more releases are planned.
 
-[**Download / product page**](https://lemerydesigns.com/lemcad) · [**Published Releases**](https://github.com/BuiltByLegacy/LemCAD/releases) · [**About LemCAD**](README.md)
+[**About LemCAD**](README.md)
+
+> [!WARNING]
+> **LemCAD is discontinued as of December 30, 2026.** There will be no more updates or fixes. If you already use LemCAD, check your STEP and STL exports in another program before relying on them.
+>
+> The rest of this page was written before LemCAD was discontinued.
 
 > **What is shipping today?** The [published Releases page](https://github.com/BuiltByLegacy/LemCAD/releases) is the source for actual version numbers, downloadable installers, fixes and checksums. The version numbers and features below are **targets, not released features or promised dates**. LemCAD is an early preview and is not yet production-qualified.
 

@@ -9,11 +9,16 @@
 
 **Modern, local-first parametric 3D design for engineers, makers, and manufacturers.**
 
-[**Download for Windows**](https://lemerydesigns.com/lemcad) · [Releases & checksums](https://github.com/BuiltByLegacy/LemCAD/releases) · [Give feedback](https://lemerydesigns.com/lemcad)
+**Discontinued December 30, 2026**
 
 **Windows · Early preview · Local-first**
 
 </div>
+
+> [!WARNING]
+> **LemCAD is discontinued as of December 30, 2026.** There will be no more updates or fixes. If you already use LemCAD, check your STEP and STL exports in another program before relying on them.
+>
+> The rest of this page was written before LemCAD was discontinued.
 
 > [!IMPORTANT]
 > **LemCAD is an early preview, not production-qualified CAD.** Some tools are experimental and may produce incomplete or incorrect results. Independently validate geometry and exports in qualified software before using them for customer, safety-critical, or released manufacturing work. Release availability and exact features depend on the installer version; consult the published release notes.
